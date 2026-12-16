@@ -13,6 +13,20 @@
 
 ---
 
+## 🌌 ویترین رسمی پروژه POMP NET MOHAMMAD
+
+صفحه اختصاصی معرفی پروژه اصلی **POMP NET MOHAMMAD** در وب‌سایت رسمی:
+
+<p align="center">
+  <a href="https://pompnet.paroond.ir/projects/pomp-net-mohammad/">
+    <img src="https://img.shields.io/badge/OPEN-POMP%20NET%20MOHAMMAD-111827?style=for-the-badge&logo=github&logoColor=white" alt="مشاهده پروژه POMP NET MOHAMMAD">
+  </a>
+</p>
+
+🔗 **صفحه پروژه:** https://pompnet.paroond.ir/projects/pomp-net-mohammad/
+
+🔗 **مخزن اصلی کد پروژه:** https://github.com/PompNetMohammadOfficial/sog_v2ryng
+
 ## ⚡ پروژه‌های ویژه
 
 - **POMP NET PANEL:** توسعه و شخصی‌سازی محیط‌های مدیریتی سرور و سیستم‌های ارتباطی با تمرکز بر تجربه کاربری، عملکرد و مدیریت حرفه‌ای.
