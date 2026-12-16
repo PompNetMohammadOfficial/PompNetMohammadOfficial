@@ -48,3 +48,12 @@
   <br><br>
   🔥 <strong>POMP NET MOHAMMAD</strong>
 </p>
+
+
+## 🌐 وب‌سایت رسمی و فهرست پروژه‌ها
+
+- وب‌سایت رسمی: https://pompnet.paroond.ir/
+- فهرست ۸۲ مخزن عمومی GitHub: https://pompnet.paroond.ir/github/
+- پروفایل GitHub: https://github.com/PompNetMohammadOfficial
+- کانال تلگرام: https://t.me/pompnet
+- ارتباط مستقیم: https://t.me/NovaTunneli
