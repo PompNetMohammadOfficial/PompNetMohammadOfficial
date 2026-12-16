@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./POMP-NET-BANNER.jpg" width="100%" alt="POMP NET MOHAMMAD">
+  <img src="./POMP-NET-BANNER-1280x853.jpg" width="100%" alt="POMP NET MOHAMMAD">
 </p>
 
 <h1 align="center">🔥 POMP NET MOHAMMAD</h1>
