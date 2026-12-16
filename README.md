@@ -25,7 +25,7 @@
 
 🔗 **صفحه پروژه:** https://pompnet.paroond.ir/projects/pomp-net-mohammad/
 
-🔗 **مخزن اصلی کد پروژه:** https://github.com/PompNetMohammadOfficial/sog_v2ryng
+🔗 **پروفایل اصلی GitHub مجموعه:** https://github.com/PompNetMohammadOfficial
 
 ## ⚡ پروژه‌های ویژه
 
