@@ -1,36 +1,45 @@
-<div align="center">🚀 POMP NET MOHAMMAD
+🔥 پمپ نت محمد | مهندسی فراتر از محدودیت‌ها
 
-Official GitHub Profile
+به دنیای POMP NET MOHAMMAD خوش آمدید!
 
-🌐 Technology • Development • Open Source
+من علاقه‌مند به طراحی، توسعه و مدیریت زیرساخت‌های دیجیتال و سیستم‌های ارتباطی هستم. تمرکز من بر ساخت ابزارهایی است که پیچیدگی را به سادگی، ایده‌ها را به محصول و فناوری را به تجربه‌ای کاربردی تبدیل می‌کنند.
 
-Welcome to my official GitHub profile!
-
----
-
-💻 About Me
-
-Developer and creator of POMP NET MOHAMMAD.
-
-Building digital tools, VPN projects, automation systems and modern web applications.
-
-🛠️ Projects
-
-- VPN & V2Ray Projects
-- Telegram Bots
-- Web Applications
-- Cloudflare & Server Solutions
-
-📡 Connect With Me
-
-Telegram: @NovaTunneli
-
-Instagram: @mohammad_panel_pomp_net
-
-YouTube: @pompnetmohammad_m
+در این مجموعه، مسیر من از مدیریت سرورها و شبکه تا توسعه پنل‌های مدیریتی، سیستم‌های هوشمند و راهکارهای ارتباطی ادامه دارد.
 
 ---
 
-POMP NET MOHAMMAD © 2026
+⚡ پروژه‌های ویژه
 
-</div>
+- POMP NET PANEL: توسعه و شخصی‌سازی محیط‌های مدیریتی سرور و سیستم‌های ارتباطی با تمرکز بر تجربه کاربری، عملکرد و مدیریت حرفه‌ای.
+- POMP NET VPN: کار روی راهکارهای اتصال، مدیریت اشتراک و ارائه سرویس‌های ارتباطی.
+- POMP NET CLOUD: تمرکز بر زیرساخت‌های ابری، استقرار سرویس‌ها، اتوماسیون و مدیریت پروژه‌های آنلاین.
+
+🛠️ حوزه‌های فعالیت
+
+- مدیریت و پیکربندی سرورهای لینوکسی
+- توسعه و شخصی‌سازی پنل‌های مدیریتی
+- زیرساخت شبکه و سیستم‌های ارتباطی
+- Docker و استقرار سرویس‌ها
+- توسعه ابزارهای اتوماسیون
+- طراحی رابط کاربری مدرن و واکنش‌گرا
+- GitHub Actions و فرایندهای انتشار نرم‌افزار
+
+🚀 فلسفه من
+
+برای من فناوری فقط نوشتن کد نیست؛ ساختن راهکارهایی است که در دنیای واقعی کار کنند.
+
+طراحی هوشمندانه، عملکرد واقعی، توسعه مستمر و احترام به امنیت چهار اصل اصلی مسیر من هستند.
+
+🌐 ارتباط با من
+
+- تلگرام: "@NovaTunneli" (https://t.me/NovaTunneli)
+- اینستاگرام: "POMP NET MOHAMMAD" (https://instagram.com/mohammad_panel_pomp_net)
+- یوتیوب: "POMP NET MOHAMMAD" (https://youtube.com/@pompnetmohammad_m)
+
+---
+
+<p align="center">از یک ایده تا یک زیرساخت واقعی؛ مسیر ساختن ادامه دارد.
+
+🔥 POMP NET MOHAMMAD
+
+</p>
